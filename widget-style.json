@@ -1,8 +1,8 @@
 {
-  "background": "#110817",
-  "accent": "#aa55e7",
-  "primaryText": "#f6f0f9",
-  "secondaryText": "#c0a9d0",
-  "border": "#533668",
+  "background": "#170d12",
+  "accent": "#ff7351",
+  "primaryText": "#ffede5",
+  "secondaryText": "#d7a69c",
+  "border": "#b04a36",
   "cornerRadius": 18
 }
